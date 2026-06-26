@@ -1,0 +1,70 @@
+{
+  "north_star": {
+    "tts_summary": "Your daily active users are at 18 against a target of 400 — that's still a long climb. D7 retention is at 31 percent, 5 points below your 36 percent target, so students are dropping off in the first week. D30 retention is at 8 percent against a 15 percent goal — the long-term stickiness isn't there yet."
+  },
+  "agents": [
+    {
+      "name": "shani",
+      "role": "Product Manager",
+      "thinking_cycles": 5,
+      "decisions_made": 2,
+      "tts_intro": "Shani ran five thinking cycles overnight and made two product decisions. She was focused on the retention gap and onboarding flow.",
+      "items": [
+        {
+          "title": "Onboarding skip rate",
+          "plain_english": "Students who skip the tutorial retain 40 percent less after one week.",
+          "tts_text": "Shani identified that students who skip the onboarding tutorial have 40 percent lower retention after one week. She's proposing we test a mandatory tutorial for new signups and created an issue for Alex to build it. If this works, it could move your D7 retention by 3 to 5 points.",
+          "extended_tts_text": "The data shows a clear pattern: students who go through the tutorial engage 40 percent more consistently. This happens because the tutorial introduces them to the core study mechanics and confidence. Without the tutorial, they land in the app confused and drop off within 2 days. The deeper issue is that new users don't understand how the system works — they need a guided first experience. If we don't fix this, we'll keep losing half our signups to churn in the first week. That's costing us about 5 to 7 potential long-term learners every day.",
+          "github_issues": ["#1290"],
+          "type": "thinking"
+        },
+        {
+          "title": "Streak cap removal",
+          "plain_english": "Removing the 7-day streak cap may boost daily return rates significantly.",
+          "tts_text": "Shani also looked at the streak mechanic. Right now streaks cap at 7 days, which kills the motivation loop. She wants to remove the cap and add milestone celebrations at 14, 30, and 60 days. She assigned this to Dan for an architecture review.",
+          "extended_tts_text": "The 7-day cap was originally designed to reset expectations and keep learning fresh, but it's actually demotivating long-term students. Once they hit 7 days, the counter resets and they lose the psychological momentum. Studies on habit formation show that momentum matters most between day 7 and day 21. By celebrating milestones at 14, 30, and 60 days, we keep the dopamine hits coming. Students with longer streaks show 60 percent higher D30 retention than those who cycle through 7-day resets. If we don't fix this, we're leaving engagement on the table and making it harder for learners to build the consistent habit.",
+          "github_issues": ["#1291"],
+          "type": "decision"
+        }
+      ]
+    },
+    {
+      "name": "rafael",
+      "role": "Business Development",
+      "thinking_cycles": 3,
+      "decisions_made": 1,
+      "tts_intro": "Rafael ran three cycles overnight, mainly focused on the Facebook ad experiment.",
+      "items": [
+        {
+          "title": "FB ad experiment",
+          "plain_english": "Three-day campaign hit target cost per acquisition, Rafael wants to scale.",
+          "tts_text": "Rafael's Facebook ad experiment is performing well after 3 days. Cost per acquisition is 43 pesos, which is under your 50 peso target. He spent 600 pesos total and wants to scale the daily budget from 200 to 500 pesos. This is in your decision queue.",
+          "extended_tts_text": "The experiment started Saturday morning targeting nursing students in Metro Manila interested in exam prep. By Tuesday evening we had 14 signups at 43 pesos per signup. That's 7 points better than the 50 peso target. The audience is responding — we're seeing 3.2 percent click-through rate, which is healthy for a learning app. Rafael wants to triple the daily spend to 500 pesos to validate whether the economics hold at scale. If he waits longer, Facebook's algorithms might pause the ad due to low budget, and we'd lose the learning. The risk of scaling is 150 pesos per day, but the upside is discovering a profitable acquisition channel.",
+          "github_issues": ["#1295"],
+          "type": "decision"
+        }
+      ]
+    }
+  ],
+  "founder_inbox": [
+    {
+      "id": 42,
+      "github_issue": "#1295",
+      "title": "FB Ad Budget Increase",
+      "plain_english": "Rafael wants to increase daily Facebook ad spend from 200 to 500 pesos after hitting target CPA.",
+      "options": [
+        "A. Approve 500 pesos per day — the data supports it after 3 days.",
+        "B. Keep at 200 pesos and wait for 7 full days of data before scaling.",
+        "C. Split the difference at 350 pesos per day as a cautious scale-up."
+      ],
+      "priority": "high",
+      "category": "decision",
+      "blocked_agents": ["rafael"],
+      "days_waiting": 2.0
+    }
+  ],
+  "agent_health": {
+    "total_incidents": 1,
+    "tts_summary": "One minor incident overnight — Alex's session timed out at 3:15 AM and was automatically restarted. No work was lost."
+  }
+}
